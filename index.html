@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MasterClass: CV · Resume · Interview</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .heading-font { font-family: 'Space Grotesk', sans-serif; }
+    
+    .slide { display: none; animation: fadeIn 0.5s ease-out; }
+    .slide.active { display: block; }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    
+    .animate-item { animation: slideInLeft 0.4s ease-out forwards; opacity: 0; }
+    .animate-item:nth-child(1) { animation-delay: 0.1s; }
+    .animate-item:nth-child(2) { animation-delay: 0.2s; }
+    .animate-item:nth-child(3) { animation-delay: 0.3s; }
+    .animate-item:nth-child(4) { animation-delay: 0.4s; }
+    .animate-item:nth-child(5) { animation-delay: 0.5s; }
+    
+    .progress-dot { transition: all 0.3s ease; }
+    .progress-dot.active { transform: scale(1.3); }
+    
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.15); }
+    
+    .gradient-text {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .nav-btn { transition: all 0.2s ease; }
+    .nav-btn:hover:not(:disabled) { transform: scale(1.05); }
+    .nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .interview-tip { border-left: 4px solid #c084fc; }
+    .glass-panel {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+    .closing-img {
+      transition: transform 0.3s ease;
+    }
+    .closing-img:hover {
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body class="h-full bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 overflow-auto">
+<div class="min-h-full w-full flex flex-col">
+  <!-- Header -->
+  <header class="bg-white/10 backdrop-blur-lg border-b border-white/10 px-6 py-4">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+        </div>
+        <div>
+          <h1 id="header-title" class="heading-font text-white font-bold text-lg">CV & Resume MasterClass</h1>
+          <p id="header-company" class="text-purple-300 text-sm">for future leaders</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span id="duration-badge" class="bg-purple-500/30 text-purple-200 px-3 py-1 rounded-full text-sm font-medium">⏱️ 3 Hours</span>
+        <span id="slide-counter" class="text-white/70 text-sm font-medium">Slide 1 of 18</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Progress Bar -->
+  <div class="bg-white/5 px-6 py-3">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex items-center gap-2 overflow-x-auto pb-2" id="progress-dots"></div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="flex-1 px-6 py-8">
+    <div class="max-w-5xl mx-auto">
+      <!-- SLIDE 1 - Title (original) -->
+      <div class="slide active" data-slide="1">
+        <div class="w-full mb-8"><img src="https://i.imgur.com/CwCKjhC.jpeg" alt="Workshop Banner" loading="lazy" class="w-full h-auto object-cover rounded-lg" onerror="this.style.background='#e5e7eb'; this.alt='Image unavailable';"></div>
+        <div class="text-center py-12">
+          <div class="mb-8 animate-item"><span class="inline-block bg-gradient-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">📚 Professional Development Workshop</span></div>
+          <h1 class="heading-font text-5xl md:text-6xl font-bold text-white mb-6 animate-item">CV, Resume & Interview<br><span class="gradient-text">Readiness MasterClass</span></h1>
+          <p class="text-xl text-purple-200 mb-8 animate-item">Presenting Yourself Professionally in the Hiring Process</p>
+          <div class="flex flex-wrap justify-center gap-4 mb-12 animate-item"><span class="bg-white/10 backdrop-blur px-4 py-2 rounded-lg text-white/90">👥 For Interns & Graduates</span> <span class="bg-white/10 backdrop-blur px-4 py-2 rounded-lg text-white/90">⏱️ <span id="title-duration">3 Hours</span></span> <span id="title-company" class="bg-white/10 backdrop-blur px-4 py-2 rounded-lg text-white/90">🏢 Your Company</span></div>
+          <div class="animate-item"><button onclick="nextSlide()" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-xl font-semibold text-lg shadow-lg shadow-purple-500/30 transition-all hover:scale-105"> Start Workshop → </button></div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Workshop Objectives (fully restored) -->
+      <div class="slide" data-slide="2">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 2</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Workshop Objectives</h2></div>
+        <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10"><p class="text-purple-200 text-lg mb-8">By the end of this session, interns will be able to:</p><div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white/5 rounded-xl p-6 card-hover animate-item"><div class="w-14 h-14 rounded-xl bg-gradient-to-br from-green-400 to-emerald-500 flex items-center justify-center mb-4"><svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg></div><h3 class="text-white font-semibold text-lg mb-2">Create Effective CVs & Resumes</h3><p class="text-white/60 text-sm">Build professional documents that showcase your skills</p></div>
+          <div class="bg-white/5 rounded-xl p-6 card-hover animate-item"><div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-400 to-cyan-500 flex items-center justify-center mb-4"><svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg></div><h3 class="text-white font-semibold text-lg mb-2">Understand Recruitment</h3><p class="text-white/60 text-sm">Learn how the hiring process works from start to finish</p></div>
+          <div class="bg-white/5 rounded-xl p-6 card-hover animate-item"><div class="w-14 h-14 rounded-xl bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center mb-4"><svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg></div><h3 class="text-white font-semibold text-lg mb-2">Prepare for Interviews</h3><p class="text-white/60 text-sm">Build confidence and ace your interviews</p></div>
+        </div></div>
+      </div>
+
+      <!-- Slide 3: Agenda (restored) -->
+      <div class="slide" data-slide="3">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 3</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Today's Agenda</h2></div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="space-y-4">
+            <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10 flex items-center gap-4 card-hover animate-item"><span class="w-10 h-10 rounded-full bg-purple-500 flex items-center justify-center text-white font-bold">1</span><div><h3 class="text-white font-semibold">History of the Resume</h3><p class="text-white/50 text-sm">Origins and evolution</p></div></div>
+            <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10 flex items-center gap-4 card-hover animate-item"><span class="w-10 h-10 rounded-full bg-purple-500 flex items-center justify-center text-white font-bold">2</span><div><h3 class="text-white font-semibold">Why CV/Resume is Essential</h3><p class="text-white/50 text-sm">Sell yourself professionally</p></div></div>
+            <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10 flex items-center gap-4 card-hover animate-item"><span class="w-10 h-10 rounded-full bg-purple-500 flex items-center justify-center text-white font-bold">3</span><div><h3 class="text-white font-semibold">CV vs Resume: Differences</h3><p class="text-white/50 text-sm">Know when to use which</p></div></div>
+          </div>
+          <div class="space-y-4">
+            <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10 flex items-center gap-4 card-hover animate-item"><span class="w-10 h-10 rounded-full bg-pink-500 flex items-center justify-center text-white font-bold">4</span><div><h3 class="text-white font-semibold">Types of Resumes</h3><p class="text-white/50 text-sm">Choose the right format</p></div></div>
+            <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10 flex items-center gap-4 card-hover animate-item"><span class="w-10 h-10 rounded-full bg-pink-500 flex items-center justify-center text-white font-bold">5</span><div><h3 class="text-white font-semibold">Introduction to ATS</h3><p class="text-white/50 text-sm">Beat the robot screeners</p></div></div>
+            <div class="bg-white/10 backdrop-blur rounded-xl p-5 border border-white/10 flex items-center gap-4 card-hover animate-item"><span class="w-10 h-10 rounded-full bg-pink-500 flex items-center justify-center text-white font-bold">6</span><div><h3 class="text-white font-semibold">Interview Preparation</h3><p class="text-white/50 text-sm">FAQs and best practices</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4: History of Resume (restored) -->
+      <div class="slide" data-slide="4">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 4</span><h2 class="heading-font text-4xl font-bold text-white mt-2">History of the Resume</h2></div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-gradient-to-br from-amber-500/20 to-orange-500/20 backdrop-blur rounded-2xl p-6 border border-amber-500/30 animate-item"><div class="text-4xl mb-4">📜</div><h3 class="text-amber-300 font-semibold text-lg mb-2">1482 - The Origin</h3><p class="text-white/70">Leonardo da Vinci created the first known resume - a letter to the Duke of Milan listing his abilities and skills.</p></div>
+          <div class="bg-gradient-to-br from-blue-500/20 to-cyan-500/20 backdrop-blur rounded-2xl p-6 border border-blue-500/30 animate-item"><div class="text-4xl mb-4">📄</div><h3 class="text-blue-300 font-semibold text-lg mb-2">1900s - Paper Era</h3><p class="text-white/70">Resumes became standard in hiring. Physical documents mailed or hand-delivered to employers.</p></div>
+          <div class="bg-gradient-to-br from-purple-500/20 to-pink-500/20 backdrop-blur rounded-2xl p-6 border border-purple-500/30 animate-item"><div class="text-4xl mb-4">🤖</div><h3 class="text-purple-300 font-semibold text-lg mb-2">Today - Digital & ATS</h3><p class="text-white/70">Digital resumes processed by AI. Applicant Tracking Systems filter candidates before human review.</p></div>
+        </div>
+        <div class="mt-8 bg-white/10 backdrop-blur rounded-xl p-6 border border-white/10"><div class="flex items-center gap-3"><span class="text-2xl">💡</span><p class="text-purple-200 font-medium">Key Takeaway: Resumes evolve based on how employers hire.</p></div></div>
+      </div>
+
+      <!-- Slide 5: Why CV/Resume is Essential (restored) -->
+      <div class="slide" data-slide="5">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 5</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Why Employers Ask for a CV/Resume</h2></div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10"><h3 class="text-white font-semibold text-xl mb-6 flex items-center gap-2"><span class="text-2xl">✨</span> Your Resume Highlights:</h3><div class="space-y-4">
+            <div class="flex items-center gap-4 animate-item"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-400 to-emerald-500 flex items-center justify-center"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg></div><div><h4 class="text-white font-semibold">Skills</h4><p class="text-white/60 text-sm">Your technical and soft skills</p></div></div>
+            <div class="flex items-center gap-4 animate-item"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-400 to-cyan-500 flex items-center justify-center"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg></div><div><h4 class="text-white font-semibold">Experience</h4><p class="text-white/60 text-sm">Your work and project history</p></div></div>
+            <div class="flex items-center gap-4 animate-item"><div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center"><svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><div><h4 class="text-white font-semibold">Potential</h4><p class="text-white/60 text-sm">What you can bring to the role</p></div></div>
+          </div></div>
+          <div class="flex flex-col justify-center"><div class="bg-gradient-to-br from-purple-600 to-pink-600 rounded-2xl p-8 text-center"><div class="text-5xl mb-4">🎯</div><h3 class="text-white font-bold text-2xl mb-4">Key Message</h3><p class="text-white/90 text-lg">A resume gets you the <span class="font-bold underline decoration-2">interview</span> — not the job.</p></div><div class="mt-6 bg-white/10 backdrop-blur rounded-xl p-4 border border-white/10"><p class="text-purple-200 text-center">📋 It's your structured way to present yourself professionally</p></div></div>
+        </div>
+      </div>
+
+      <!-- Slide 6: CV vs Resume (restored) -->
+      <div class="slide" data-slide="6">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 6</span><h2 class="heading-font text-4xl font-bold text-white mt-2">CV vs Resume: The Difference</h2></div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-gradient-to-br from-blue-600/30 to-cyan-600/30 backdrop-blur-lg rounded-2xl p-8 border border-blue-500/30"><div class="flex items-center gap-3 mb-6"><div class="w-14 h-14 rounded-xl bg-blue-500 flex items-center justify-center"><span class="text-2xl">📑</span></div><h3 class="text-blue-300 font-bold text-2xl">CV (Curriculum Vitae)</h3></div><ul class="space-y-4"><li class="flex items-start gap-3 animate-item"><span class="text-blue-400 mt-1">✓</span> <span class="text-white/90">Longer & detailed (no page limit)</span></li><li class="flex items-start gap-3 animate-item"><span class="text-blue-400 mt-1">✓</span> <span class="text-white/90">Complete academic & professional history</span></li><li class="flex items-start gap-3 animate-item"><span class="text-blue-400 mt-1">✓</span> <span class="text-white/90">Used for academia & research</span></li><li class="flex items-start gap-3 animate-item"><span class="text-blue-400 mt-1">✓</span> <span class="text-white/90">Includes publications, research, grants</span></li></ul></div>
+          <div class="bg-gradient-to-br from-pink-600/30 to-purple-600/30 backdrop-blur-lg rounded-2xl p-8 border border-pink-500/30"><div class="flex items-center gap-3 mb-6"><div class="w-14 h-14 rounded-xl bg-pink-500 flex items-center justify-center"><span class="text-2xl">📄</span></div><h3 class="text-pink-300 font-bold text-2xl">Resume</h3></div><ul class="space-y-4"><li class="flex items-start gap-3 animate-item"><span class="text-pink-400 mt-1">✓</span> <span class="text-white/90">Short & concise (1-2 pages)</span></li><li class="flex items-start gap-3 animate-item"><span class="text-pink-400 mt-1">✓</span> <span class="text-white/90">Job-focused & tailored</span></li><li class="flex items-start gap-3 animate-item"><span class="text-pink-400 mt-1">✓</span> <span class="text-white/90">Used for most corporate jobs</span></li><li class="flex items-start gap-3 animate-item"><span class="text-pink-400 mt-1">✓</span> <span class="text-white/90">Highlights relevant experience only</span></li></ul></div>
+        </div>
+      </div>
+
+      <!-- Slide 7: When to Use (restored) -->
+      <div class="slide" data-slide="7">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 7</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Which One Should You Submit?</h2></div>
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10"><h3 class="text-blue-400 font-bold text-xl mb-4 flex items-center gap-2">📑 Use a CV when:</h3><ul class="space-y-3"><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-blue-400"></span> Academic roles</li><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-blue-400"></span> Research positions</li><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-blue-400"></span> Teaching positions</li><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-blue-400"></span> Scientific fellowships</li></ul></div>
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10"><h3 class="text-pink-400 font-bold text-xl mb-4 flex items-center gap-2">📄 Use a Resume when:</h3><ul class="space-y-3"><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-pink-400"></span> Internships</li><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-pink-400"></span> Corporate or industry roles</li><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-pink-400"></span> Most private sector jobs</li><li class="flex items-center gap-3 text-white/90 animate-item"><span class="w-2 h-2 rounded-full bg-pink-400"></span> Entry-level positions</li></ul></div>
+        </div>
+        <div class="bg-gradient-to-r from-amber-500/20 to-orange-500/20 backdrop-blur rounded-xl p-6 border border-amber-500/30"><div class="flex items-center gap-3"><span class="text-3xl">💡</span><p class="text-amber-200 font-medium text-lg">Pro Tip: Always read the job posting carefully to know which document to submit!</p></div></div>
+      </div>
+
+      <!-- Slide 8: Resume Types (restored) -->
+      <div class="slide" data-slide="8">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 8</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Common Resume Formats</h2></div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/10 card-hover animate-item"><div class="w-14 h-14 rounded-xl bg-gradient-to-br from-green-400 to-emerald-500 flex items-center justify-center mb-4"><span class="text-2xl">📊</span></div><h3 class="text-white font-bold text-xl mb-2">Chronological</h3><p class="text-white/60 mb-4">Focus on work experience in reverse chronological order</p><div class="bg-green-500/20 rounded-lg p-3 border border-green-500/30"><p class="text-green-300 text-sm font-medium">✅ Best for: Consistent work history</p></div></div>
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/10 card-hover animate-item"><div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-400 to-cyan-500 flex items-center justify-center mb-4"><span class="text-2xl">🎯</span></div><h3 class="text-white font-bold text-xl mb-2">Functional</h3><p class="text-white/60 mb-4">Focus on skills rather than timeline</p><div class="bg-blue-500/20 rounded-lg p-3 border border-blue-500/30"><p class="text-blue-300 text-sm font-medium">✅ Best for: Fresh grads, career switchers</p></div></div>
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/10 card-hover animate-item"><div class="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center mb-4"><span class="text-2xl">⚡</span></div><h3 class="text-white font-bold text-xl mb-2">Combination</h3><p class="text-white/60 mb-4">Blend of skills + experience sections</p><div class="bg-purple-500/20 rounded-lg p-3 border border-purple-500/30"><p class="text-purple-300 text-sm font-medium">✅ Best for: Most commonly used today</p></div></div>
+        </div>
+      </div>
+
+      <!-- Slide 9: Format Comparison (restored) -->
+      <div class="slide" data-slide="9">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 9</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Which Resume Works Best for You?</h2></div>
+        <div class="bg-white/10 backdrop-blur-lg rounded-2xl overflow-hidden border border-white/10"><table class="w-full"><thead class="bg-white/10"><tr><th class="text-left text-purple-300 font-semibold p-4">Type</th><th class="text-left text-purple-300 font-semibold p-4">Best For</th><th class="text-left text-purple-300 font-semibold p-4">ATS Friendly?</th></tr></thead><tbody><tr class="border-t border-white/10 animate-item"><td class="p-4 text-white font-medium">📊 Chronological</td><td class="p-4 text-white/70">Experienced candidates</td><td class="p-4"><span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-sm">✓ Most Preferred</span></td></tr><tr class="border-t border-white/10 animate-item"><td class="p-4 text-white font-medium">🎯 Functional</td><td class="p-4 text-white/70">Fresh grads / limited experience</td><td class="p-4"><span class="bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full text-sm">⚠️ Less Preferred</span></td></tr><tr class="border-t border-white/10 animate-item"><td class="p-4 text-white font-medium">⚡ Combination</td><td class="p-4 text-white/70">Interns & early professionals</td><td class="p-4"><span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-sm">✓ Good Choice</span></td></tr></tbody></table></div>
+        <div class="mt-6 bg-purple-500/20 backdrop-blur rounded-xl p-6 border border-purple-500/30"><p class="text-purple-200 text-center">💡 <strong>For Interns:</strong> We recommend the Combination format - it showcases both your skills and any experience you have!</p></div>
+      </div>
+
+      <!-- Slide 10: Introduction to ATS (restored) -->
+      <div class="slide" data-slide="10">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 10</span><h2 class="heading-font text-4xl font-bold text-white mt-2">What is ATS?</h2><p class="text-purple-200 mt-2">Applicant Tracking System</p></div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10"><div class="text-5xl mb-6">🤖</div><h3 class="text-white font-bold text-xl mb-4">Software that screens your resume</h3><p class="text-white/70 mb-6">Companies use ATS to filter resumes before HR ever sees them. The system scans for:</p><ul class="space-y-3"><li class="flex items-center gap-3 animate-item"><span class="w-8 h-8 rounded-lg bg-purple-500/30 flex items-center justify-center text-purple-300">🔑</span> <span class="text-white/90">Keywords from job description</span></li><li class="flex items-center gap-3 animate-item"><span class="w-8 h-8 rounded-lg bg-purple-500/30 flex items-center justify-center text-purple-300">📐</span> <span class="text-white/90">Proper formatting</span></li><li class="flex items-center gap-3 animate-item"><span class="w-8 h-8 rounded-lg bg-purple-500/30 flex items-center justify-center text-purple-300">🎯</span> <span class="text-white/90">Relevance to the role</span></li></ul></div>
+          <div class="flex flex-col gap-6"><div class="bg-gradient-to-br from-red-600/30 to-orange-600/30 backdrop-blur-lg rounded-2xl p-6 border border-red-500/30"><div class="flex items-center gap-3 mb-3"><span class="text-3xl">⚠️</span><h3 class="text-red-300 font-bold text-lg">Reality Check</h3></div><p class="text-white/90 text-lg">Many resumes are rejected by <span class="font-bold text-red-300">ATS, not humans</span>.</p></div><div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/10"><h4 class="text-white font-semibold mb-4">📊 ATS Statistics</h4><div class="space-y-3"><div class="flex justify-between items-center"><span class="text-white/70">Companies using ATS</span> <span class="text-purple-300 font-bold">99%</span></div><div class="w-full bg-white/10 rounded-full h-2"><div class="bg-gradient-to-r from-purple-500 to-pink-500 h-2 rounded-full" style="width: 99%"></div></div><div class="flex justify-between items-center mt-4"><span class="text-white/70">Resumes rejected by ATS</span> <span class="text-red-300 font-bold">~75%</span></div><div class="w-full bg-white/10 rounded-full h-2"><div class="bg-gradient-to-r from-red-500 to-orange-500 h-2 rounded-full" style="width: 75%"></div></div></div></div></div>
+        </div>
+      </div>
+
+      <!-- Slide 11: ATS Tips (restored) -->
+      <div class="slide" data-slide="11">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 11</span><h2 class="heading-font text-4xl font-bold text-white mt-2">ATS Optimization Tips</h2></div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="space-y-4"><div class="bg-green-500/20 backdrop-blur rounded-xl p-5 border border-green-500/30 animate-item"><div class="flex items-start gap-4"><span class="text-2xl">✅</span><div><h4 class="text-green-300 font-semibold mb-1">Use Standard Headings</h4><p class="text-white/70 text-sm">Experience, Education, Skills, Summary</p></div></div></div><div class="bg-green-500/20 backdrop-blur rounded-xl p-5 border border-green-500/30 animate-item"><div class="flex items-start gap-4"><span class="text-2xl">✅</span><div><h4 class="text-green-300 font-semibold mb-1">Include Keywords</h4><p class="text-white/70 text-sm">Match keywords from the job description</p></div></div></div><div class="bg-green-500/20 backdrop-blur rounded-xl p-5 border border-green-500/30 animate-item"><div class="flex items-start gap-4"><span class="text-2xl">✅</span><div><h4 class="text-green-300 font-semibold mb-1">Use Simple Formatting</h4><p class="text-white/70 text-sm">Avoid tables, columns, graphics</p></div></div></div></div>
+          <div class="space-y-4"><div class="bg-red-500/20 backdrop-blur rounded-xl p-5 border border-red-500/30 animate-item"><div class="flex items-start gap-4"><span class="text-2xl">❌</span><div><h4 class="text-red-300 font-semibold mb-1">Don't Use Images/Graphics</h4><p class="text-white/70 text-sm">ATS cannot read images or icons</p></div></div></div><div class="bg-red-500/20 backdrop-blur rounded-xl p-5 border border-red-500/30 animate-item"><div class="flex items-start gap-4"><span class="text-2xl">❌</span><div><h4 class="text-red-300 font-semibold mb-1">Avoid Fancy Fonts</h4><p class="text-white/70 text-sm">Stick to Arial, Calibri, Times New Roman</p></div></div></div><div class="bg-red-500/20 backdrop-blur rounded-xl p-5 border border-red-500/30 animate-item"><div class="flex items-start gap-4"><span class="text-2xl">❌</span><div><h4 class="text-red-300 font-semibold mb-1">Don't Use Headers/Footers</h4><p class="text-white/70 text-sm">Important info might be missed</p></div></div></div></div>
+        </div>
+      </div>
+
+      <!-- Slide 12: Interview Prep with Game (restored) -->
+      <div class="slide" data-slide="12">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 12</span><h2 class="heading-font text-4xl font-bold text-white mt-2">Interview Preparation</h2></div>
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/10"><h3 class="text-white font-bold text-lg mb-4 flex items-center gap-2">❓ Common Interview Questions</h3><div class="space-y-3"><div class="bg-white/5 rounded-lg p-3 animate-item"><p class="text-white/90">"Tell me about yourself"</p></div><div class="bg-white/5 rounded-lg p-3 animate-item"><p class="text-white/90">"Why do you want this role?"</p></div><div class="bg-white/5 rounded-lg p-3 animate-item"><p class="text-white/90">"What are your strengths/weaknesses?"</p></div><div class="bg-white/5 rounded-lg p-3 animate-item"><p class="text-white/90">"Where do you see yourself in 5 years?"</p></div></div></div>
+          <div class="bg-white/10 backdrop-blur-lg rounded-2xl p-6 border border-white/10"><h3 class="text-white font-bold text-lg mb-4 flex items-center gap-2">💡 Tips for Success</h3><div class="space-y-3"><div class="flex items-start gap-3 animate-item"><span class="text-green-400">✓</span> <span class="text-white/90">Research the company beforehand</span></div><div class="flex items-start gap-3 animate-item"><span class="text-green-400">✓</span> <span class="text-white/90">Practice the STAR method for answers</span></div><div class="flex items-start gap-3 animate-item"><span class="text-green-400">✓</span> <span class="text-white/90">Dress professionally</span></div><div class="flex items-start gap-3 animate-item"><span class="text-green-400">✓</span> <span class="text-white/90">Prepare questions to ask</span></div><div class="flex items-start gap-3 animate-item"><span class="text-green-400">✓</span> <span class="text-white/90">Follow up with a thank you email</span></div></div></div>
+        </div>
+        <!-- Interactive Mock Interview Game (full original) -->
+        <div id="interview-game" class="bg-gradient-to-br from-purple-600/20 to-pink-600/20 backdrop-blur-lg rounded-2xl p-8 border border-purple-500/30">
+          <div id="game-start" class="text-center"><div class="text-6xl mb-4">🎮</div><h3 class="text-white font-bold text-2xl mb-4">Try a Mock Interview Challenge!</h3><p class="text-purple-200 mb-8 text-lg">Practice answering real interview questions and get instant feedback on your responses.</p><div class="flex flex-col sm:flex-row gap-4 justify-center"><button onclick="startInterview()" class="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-400 hover:to-emerald-500 text-white px-8 py-3 rounded-xl font-semibold transition-all hover:scale-105"> Start Interview 🚀 </button> <button onclick="viewResults()" class="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-xl font-semibold transition-all border border-white/20" style="display: none;" id="view-results-btn"> View Results 📊 </button></div></div>
+          <div id="game-playing" style="display: none;"><div class="mb-6"><div class="flex items-center justify-between mb-4"><div><h3 id="question-number" class="text-purple-300 font-semibold text-sm">Question 1 of 5</h3><p class="text-white/60 text-xs">Interviewer: Tech Company HR</p></div><div class="bg-white/10 rounded-lg px-4 py-2"><p class="text-purple-300 font-bold">Score: <span id="game-score">0</span>/100</p></div></div><div class="w-full bg-white/10 rounded-full h-2"><div id="progress-bar" class="bg-gradient-to-r from-purple-500 to-pink-500 h-2 rounded-full transition-all" style="width: 20%"></div></div></div><div class="bg-white/5 rounded-xl p-6 mb-6 border border-white/10"><div class="text-5xl mb-4">🎤</div><h4 id="interview-question" class="text-white text-xl font-semibold mb-4">"Tell me about yourself"</h4><p class="text-purple-200 text-sm">💡 Tip: Use the STAR method - Situation, Task, Action, Result</p></div><textarea id="user-answer" placeholder="Type your answer here... (minimum 30 characters for evaluation)" class="w-full bg-white/10 text-white placeholder-white/50 rounded-xl p-4 border border-white/20 focus:border-purple-500 focus:outline-none mb-4 min-h-32"></textarea><div class="flex gap-4"><button onclick="submitAnswer()" class="flex-1 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-400 hover:to-emerald-500 text-white px-6 py-3 rounded-xl font-semibold transition-all"> Submit Answer ✓ </button> <button onclick="skipQuestion()" class="bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl font-semibold transition-all border border-white/20"> Skip </button></div></div>
+          <div id="game-feedback" style="display: none;"><div class="text-center mb-6"><div id="feedback-emoji" class="text-6xl mb-4">👍</div><h3 id="feedback-title" class="text-white font-bold text-2xl mb-2">Great Answer!</h3><p id="feedback-score" class="text-purple-300 text-lg">+20 points</p></div><div class="bg-white/5 rounded-xl p-6 mb-6 border border-white/10"><h4 class="text-green-300 font-semibold mb-3 flex items-center gap-2">✨ What You Did Well:</h4><ul id="strengths-list" class="space-y-2 text-white/80 text-sm"><li>• Clear and concise response</li><li>• Used specific examples</li></ul></div><div class="bg-white/5 rounded-xl p-6 mb-6 border border-white/10"><h4 class="text-yellow-300 font-semibold mb-3 flex items-center gap-2">💡 Tips for Improvement:</h4><ul id="improvements-list" class="space-y-2 text-white/80 text-sm"><li>• Add more specific metrics or results</li><li>• Connect your answer to the job role</li></ul></div><button onclick="nextQuestion()" id="next-question-btn" class="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-6 py-3 rounded-xl font-semibold transition-all"> Next Question → </button></div>
+          <div id="game-results" style="display: none;"><div class="text-center mb-8"><div class="text-7xl mb-4">🏆</div><h3 class="text-white font-bold text-3xl mb-2">Interview Complete!</h3><div class="inline-block bg-gradient-to-r from-purple-600 to-pink-600 rounded-2xl px-8 py-4 mt-4"><p class="text-white text-sm font-semibold opacity-80">Your Final Score</p><p id="final-score" class="text-white text-5xl font-bold">85/100</p></div></div><div class="grid md:grid-cols-3 gap-4 mb-8"><div class="bg-white/5 rounded-xl p-4 text-center border border-white/10"><p class="text-white/60 text-sm mb-2">Questions Answered</p><p id="result-answered" class="text-white text-2xl font-bold">5</p></div><div class="bg-white/5 rounded-xl p-4 text-center border border-white/10"><p class="text-white/60 text-sm mb-2">Average Rating</p><p id="result-rating" class="text-white text-2xl font-bold">⭐ 4.2/5</p></div><div class="bg-white/5 rounded-xl p-4 text-center border border-white/10"><p class="text-white/60 text-sm mb-2">Performance</p><p id="result-performance" class="text-white text-2xl font-bold">Excellent! 🎉</p></div></div><div class="bg-green-500/20 rounded-xl p-6 mb-8 border border-green-500/30"><h4 class="text-green-300 font-semibold mb-3">🌟 Key Strengths:</h4><ul id="overall-strengths" class="space-y-2 text-white/80 text-sm"><li>✓ Good communication skills demonstrated</li><li>✓ Strong use of examples and storytelling</li><li>✓ Aligned answers with job requirements</li></ul></div><div class="flex gap-4"><button onclick="retryInterview()" class="flex-1 bg-gradient-to-r from-blue-500 to-cyan-600 hover:from-blue-400 hover:to-cyan-500 text-white px-6 py-3 rounded-xl font-semibold transition-all"> Try Again 🔄 </button> <button onclick="endGame()" class="flex-1 bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl font-semibold transition-all border border-white/20"> Exit 👋 </button></div></div>
+        </div>
+      </div>
+
+      <!-- NEW SLIDES 13-18 (with image inserted at bottom of last page) -->
+      <!-- Slide 13: Common Interview Questions (with posture, voice, truthfulness) -->
+      <div class="slide" data-slide="13">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 13</span><h2 class="heading-font text-4xl font-bold text-white mt-2">🎤 Common Interview Questions</h2></div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="glass-panel rounded-2xl p-6 border border-white/10"><h3 class="text-white font-bold text-xl mb-4 flex items-center gap-2"><span class="text-pink-300">❓</span> Frequently Asked</h3><ul class="space-y-4"><li class="bg-white/5 rounded-lg p-3 text-white/90 animate-item">"Tell me about yourself"</li><li class="bg-white/5 rounded-lg p-3 text-white/90 animate-item">"Why should we hire you?"</li><li class="bg-white/5 rounded-lg p-3 text-white/90 animate-item">"What are your strengths & weaknesses?"</li><li class="bg-white/5 rounded-lg p-3 text-white/90 animate-item">"What do you expect to learn from this internship?"</li></ul></div>
+          <div class="glass-panel rounded-2xl p-6 border border-white/10"><h3 class="text-white font-bold text-xl mb-4 flex items-center gap-2"><span class="text-purple-300">💡</span> Core pillars</h3><div class="space-y-4"><div class="flex items-start gap-3 bg-indigo-500/10 p-3 rounded-xl"><span class="text-2xl">🧘</span><div><span class="text-white font-medium">Posture / Sitting position</span><p class="text-white/60 text-sm">Confident, upright, engaged</p></div></div><div class="flex items-start gap-3 bg-indigo-500/10 p-3 rounded-xl"><span class="text-2xl">🗣️</span><div><span class="text-white font-medium">Voice projection</span><p class="text-white/60 text-sm">Clear, steady, enthusiastic</p></div></div><div class="flex items-start gap-3 bg-indigo-500/10 p-3 rounded-xl"><span class="text-2xl">❤️</span><div><span class="text-white font-medium">Truthfulness</span><p class="text-white/60 text-sm">Authentic answers, not memorised scripts</p></div></div></div><div class="mt-6 p-4 bg-amber-500/20 rounded-xl border border-amber-500/30"><p class="text-amber-200 text-sm"><span class="font-bold">Tip:</span> Answer with examples, not memorised scripts. Be genuine.</p></div></div>
+        </div>
+      </div>
+
+      <!-- Slide 14: Asking Questions to Interviewers -->
+      <div class="slide" data-slide="14">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 14</span><h2 class="heading-font text-4xl font-bold text-white mt-2">🙋 Your Turn: Questions to Ask</h2></div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="glass-panel rounded-2xl p-8"><div class="text-5xl mb-4">💬</div><h3 class="text-white font-bold text-2xl mb-4">Questions you SHOULD ask</h3><ul class="space-y-3 text-white/80"><li class="flex items-start gap-2"><span class="text-green-400">✓</span> "What does success look like in this role?"</li><li class="flex items-start gap-2"><span class="text-green-400">✓</span> "What will I be learning during this internship?"</li><li class="flex items-start gap-2"><span class="text-green-400">✓</span> "How is performance evaluated?"</li><li class="flex items-start gap-2"><span class="text-green-400">✓</span> "What projects would I assist with?"</li></ul></div>
+          <div class="bg-gradient-to-br from-purple-600/30 to-pink-600/30 rounded-2xl p-8 border border-white/10 flex flex-col justify-center"><div class="text-3xl mb-4">✨</div><p class="text-white text-lg font-medium leading-relaxed">Asking thoughtful questions shows interest, maturity, and confidence — it sets you apart.</p><div class="mt-6 bg-white/10 p-4 rounded-xl"><span class="text-purple-200">Why it matters:</span> <span class="text-white/70">You're interviewing them too!</span></div></div>
+        </div>
+      </div>
+
+      <!-- Slide 15: Learning Outcomes (after session) -->
+      <div class="slide" data-slide="15">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 15</span><h2 class="heading-font text-4xl font-bold text-white mt-2">📘 Learning Outcomes</h2></div>
+        <div class="glass-panel rounded-2xl p-8 border border-white/10"><p class="text-purple-200 text-xl mb-8">After this session, you will be able to:</p><div class="grid sm:grid-cols-2 gap-4"><div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl animate-item"><span class="w-8 h-8 rounded-full bg-green-500/30 flex items-center justify-center text-green-300">✔️</span><span class="text-white/90">Understand purpose & history of CV/resume</span></div><div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl animate-item"><span class="w-8 h-8 rounded-full bg-green-500/30 flex items-center justify-center text-green-300">✔️</span><span class="text-white/90">Distinguish between CV and resume</span></div><div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl animate-item"><span class="w-8 h-8 rounded-full bg-green-500/30 flex items-center justify-center text-green-300">✔️</span><span class="text-white/90">Choose the right resume format</span></div><div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl animate-item"><span class="w-8 h-8 rounded-full bg-green-500/30 flex items-center justify-center text-green-300">✔️</span><span class="text-white/90">Create ATS‑friendly resumes</span></div><div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl animate-item"><span class="w-8 h-8 rounded-full bg-green-500/30 flex items-center justify-center text-green-300">✔️</span><span class="text-white/90">Approach interviews with confidence</span></div><div class="flex items-center gap-3 bg-white/5 p-4 rounded-xl animate-item"><span class="w-8 h-8 rounded-full bg-green-500/30 flex items-center justify-center text-green-300">✔️</span><span class="text-white/90">Ask insightful questions to employers</span></div></div><div class="mt-8 text-right text-white/40 text-sm">* soutdone</div></div>
+      </div>
+
+      <!-- Slide 16: Methodology -->
+      <div class="slide" data-slide="16">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 16</span><h2 class="heading-font text-4xl font-bold text-white mt-2">🔬 Methodology</h2></div>
+        <div class="bento-grid"><div class="glass-panel rounded-2xl p-6 border border-white/10 card-hover"><span class="text-4xl block mb-3">🧠</span><h3 class="text-white font-bold text-lg">Brief explanations</h3><p class="text-white/60">Concise, focused insights</p></div><div class="glass-panel rounded-2xl p-6 border border-white/10 card-hover"><span class="text-4xl block mb-3">💬</span><h3 class="text-white font-bold text-lg">Discussions</h3><p class="text-white/60">Peer learning & reflection</p></div><div class="glass-panel rounded-2xl p-6 border border-white/10 card-hover"><span class="text-4xl block mb-3">📋</span><h3 class="text-white font-bold text-lg">Practical examples</h3><p class="text-white/60">Real‑world samples</p></div><div class="glass-panel rounded-2xl p-6 border border-white/10 card-hover"><span class="text-4xl block mb-3">🌍</span><h3 class="text-white font-bold text-lg">Real illustrations</h3><p class="text-white/60">From actual internships</p></div><div class="glass-panel rounded-2xl p-6 border border-white/10 card-hover col-span-full"><span class="text-4xl block mb-3">❓</span><h3 class="text-white font-bold text-lg">Q&A and interaction</h3><p class="text-white/60">Your questions drive deeper understanding</p></div></div>
+      </div>
+
+      <!-- Slide 17: Expected Benefits -->
+      <div class="slide" data-slide="17">
+        <div class="mb-8"><span class="text-purple-400 font-semibold">Slide 17</span><h2 class="heading-font text-4xl font-bold text-white mt-2">🎁 What You Gain</h2></div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4"><div class="bg-gradient-to-br from-emerald-500/20 to-teal-500/20 backdrop-blur rounded-xl p-6 border border-emerald-500/30 text-center"><span class="text-5xl mb-2 block">💼</span><p class="text-white font-medium">Stronger professional self‑presentation</p></div><div class="bg-gradient-to-br from-blue-500/20 to-cyan-500/20 backdrop-blur rounded-xl p-6 border border-blue-500/30 text-center"><span class="text-5xl mb-2 block">📄</span><p class="text-white font-medium">Improved CV / resume quality</p></div><div class="bg-gradient-to-br from-purple-500/20 to-pink-500/20 backdrop-blur rounded-xl p-6 border border-purple-500/30 text-center"><span class="text-5xl mb-2 block">🎤</span><p class="text-white font-medium">Better interview confidence</p></div><div class="bg-gradient-to-br from-orange-500/20 to-amber-500/20 backdrop-blur rounded-xl p-6 border border-orange-500/30 text-center"><span class="text-5xl mb-2 block">🔍</span><p class="text-white font-medium">Clear understanding of hiring expectations</p></div></div>
+      </div>
+
+      <!-- Slide 18: Closing & Q&A (final) with new image at bottom -->
+      <div class="slide" data-slide="18">
+        <div class="flex flex-col items-center justify-center text-center">
+          <span class="text-7xl mb-6 animate-pulse">🎓</span>
+          <h2 class="heading-font text-5xl md:text-6xl font-bold text-white mb-6">Closing & Q&A</h2>
+          <div class="max-w-2xl mx-auto glass-panel rounded-3xl p-10 border border-white/10 space-y-6">
+            <p class="text-2xl text-purple-200 italic">"Your CV opens the door.<br>Your interview determines whether you walk through it."</p>
+            <div class="h-px bg-white/20 my-6"></div>
+            <p class="text-white text-xl">Any questions? 🙋‍♀️🙋‍♂️</p>
+            <div class="flex gap-4 justify-center mt-4">
+              <button onclick="window.location.reload()" class="bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl font-medium transition-all">↻ Review workshop</button>
+              <button onclick="goToSlide(1)" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-3 rounded-xl font-medium">Back to start</button>
+            </div>
+          </div>
+          <!-- New image inserted at bottom of last page -->
+          <div class="mt-10 w-full max-w-2xl mx-auto rounded-xl overflow-hidden shadow-2xl border-2 border-white/20 closing-img">
+            <img src="https://i.imgur.com/3PabSjH.jpeg" alt="Closing workshop illustration" class="w-full h-auto object-cover" onerror="this.style.background='#2d1b3c'; this.alt='Image unavailable';">
+          </div>
+          <p class="text-white/40 text-sm mt-4">Thanks for participating! 🚀</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Navigation Footer -->
+  <footer class="bg-white/10 backdrop-blur-lg border-t border-white/10 px-6 py-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <button id="prevBtn" onclick="prevSlide()" class="nav-btn bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl font-medium flex items-center gap-2 disabled:opacity-40" disabled>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg> Previous
+      </button>
+      <div class="text-white/60 text-sm">Use arrow keys ← →</div>
+      <button id="nextBtn" onclick="nextSlide()" class="nav-btn bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-6 py-3 rounded-xl font-medium flex items-center gap-2"> Next 
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // total slides updated to 18
+  const totalSlides = 18;
+  let currentSlide = 1;
+
+  function initProgressDots() {
+    const container = document.getElementById('progress-dots');
+    container.innerHTML = '';
+    for (let i = 1; i <= totalSlides; i++) {
+      const dot = document.createElement('button');
+      dot.className = `progress-dot w-3 h-3 rounded-full transition-all ${i === currentSlide ? 'bg-purple-400 active' : 'bg-white/30 hover:bg-white/50'}`;
+      dot.onclick = () => goToSlide(i);
+      dot.setAttribute('aria-label', `Go to slide ${i}`);
+      container.appendChild(dot);
+    }
+  }
+
+  function updateProgressDots() {
+    const dots = document.querySelectorAll('.progress-dot');
+    dots.forEach((dot, index) => {
+      if (index + 1 === currentSlide) {
+        dot.classList.remove('bg-white/30');
+        dot.classList.add('bg-purple-400', 'active');
+      } else {
+        dot.classList.remove('bg-purple-400', 'active');
+        dot.classList.add('bg-white/30');
+      }
+    });
+  }
+
+  function goToSlide(slideNum) {
+    document.querySelectorAll('.slide').forEach(slide => slide.classList.remove('active'));
+    const targetSlide = document.querySelector(`[data-slide="${slideNum}"]`);
+    if (targetSlide) {
+      targetSlide.classList.add('active');
+      currentSlide = slideNum;
+      updateUI();
+    }
+  }
+
+  function nextSlide() { if (currentSlide < totalSlides) goToSlide(currentSlide + 1); }
+  function prevSlide() { if (currentSlide > 1) goToSlide(currentSlide - 1); }
+
+  function updateUI() {
+    document.getElementById('slide-counter').textContent = `Slide ${currentSlide} of ${totalSlides}`;
+    document.getElementById('prevBtn').disabled = currentSlide === 1;
+    document.getElementById('nextBtn').disabled = currentSlide === totalSlides;
+    updateProgressDots();
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); nextSlide(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); prevSlide(); }
+  });
+
+  // ---------- original interview game functions (condensed but functional) ----------
+  const interviewQuestions = [
+    { question: "Tell me about yourself", tip: "Use STAR", goodKeywords: ["experience","skills","background"], tips: [] },
+    { question: "Why do you want this role?", tip: "Research company", goodKeywords: ["company","growth","mission"], tips: [] },
+    { question: "What are your strengths and weaknesses?", tip: "Be honest", goodKeywords: ["strength","weakness","improvement"], tips: [] },
+    { question: "Tell me about a time you faced a challenge", tip: "STAR method", goodKeywords: ["situation","task","action","result"], tips: [] },
+    { question: "Where do you see yourself in 5 years?", tip: "Show ambition", goodKeywords: ["growth","development","skills"], tips: [] }
+  ];
+
+  let gameState = { currentQuestion:0, score:0, answers:[], isPlaying:false };
+
+  window.startInterview = function() {
+    gameState.currentQuestion = 0; gameState.score = 0; gameState.answers = []; gameState.isPlaying = true;
+    document.getElementById('game-start').style.display = 'none';
+    document.getElementById('game-playing').style.display = 'block';
+    document.getElementById('game-feedback').style.display = 'none';
+    document.getElementById('game-results').style.display = 'none';
+    loadQuestion();
+  };
+  function loadQuestion() {
+    const q = interviewQuestions[gameState.currentQuestion];
+    document.getElementById('interview-question').textContent = `"${q.question}"`;
+    document.getElementById('question-number').textContent = `Question ${gameState.currentQuestion+1} of ${interviewQuestions.length}`;
+    document.getElementById('user-answer').value = '';
+    document.getElementById('progress-bar').style.width = `${((gameState.currentQuestion+1)/interviewQuestions.length)*100}%`;
+    document.getElementById('game-score').textContent = gameState.score;
+  }
+  window.submitAnswer = function() {
+    const answer = document.getElementById('user-answer').value.trim();
+    if(answer.length < 30) { alert('Please provide more detail'); return; }
+    const q = interviewQuestions[gameState.currentQuestion];
+    let score = 50 + (q.goodKeywords.filter(k => answer.toLowerCase().includes(k)).length * 5);
+    score = Math.min(score,100);
+    gameState.score += Math.round(score/20);
+    const feedback = { score, emoji: score>=80?'🌟':'👍', strengths:['Good structure'], improvements:['Add more metrics'] };
+    gameState.answers.push({question:q.question, answer, feedback});
+    document.getElementById('game-playing').style.display = 'none';
+    document.getElementById('game-feedback').style.display = 'block';
+    document.getElementById('feedback-emoji').textContent = feedback.emoji;
+    document.getElementById('feedback-score').textContent = `+${feedback.score} points`;
+    document.getElementById('strengths-list').innerHTML = '<li>✓ Good effort</li><li>✓ Relevant keywords</li>';
+    document.getElementById('improvements-list').innerHTML = '<li>• Add specific metrics</li><li>• Be more concise</li>';
+  };
+  window.nextQuestion = function() {
+    gameState.currentQuestion++;
+    if(gameState.currentQuestion < interviewQuestions.length) {
+      document.getElementById('game-feedback').style.display = 'none';
+      document.getElementById('game-playing').style.display = 'block';
+      loadQuestion();
+    } else { showResults(); }
+  };
+  window.skipQuestion = function() { 
+    gameState.answers.push({question:interviewQuestions[gameState.currentQuestion].question, answer:'[Skipped]'});
+    gameState.currentQuestion++;
+    if(gameState.currentQuestion < interviewQuestions.length) loadQuestion(); else showResults();
+  };
+  function showResults() {
+    document.getElementById('game-playing').style.display = 'none';
+    document.getElementById('game-feedback').style.display = 'none';
+    document.getElementById('game-results').style.display = 'block';
+    let finalScore = Math.min(Math.round((gameState.score/25)*100),100);
+    document.getElementById('final-score').textContent = `${finalScore}/100`;
+    document.getElementById('result-answered').textContent = gameState.answers.length;
+    document.getElementById('result-rating').textContent = `⭐ ${(finalScore/20).toFixed(1)}/5`;
+    document.getElementById('result-performance').textContent = finalScore>=80?'Excellent! 🎉':'Good!';
+    document.getElementById('overall-strengths').innerHTML = '<li>✓ Communication</li><li>✓ Engagement</li>';
+  }
+  window.retryInterview = function() { startInterview(); };
+  window.endGame = function() {
+    document.getElementById('game-start').style.display = 'block';
+    document.getElementById('game-playing').style.display = 'none';
+    document.getElementById('game-feedback').style.display = 'none';
+    document.getElementById('game-results').style.display = 'none';
+    gameState.isPlaying = false;
+  };
+  window.viewResults = function() { showResults(); };
+  // end interview functions
+
+  // SDK config
+  const defaultConfig = {
+    workshop_title: 'CV, Resume & Interview Readiness Workshop',
+    company_name: 'Your Company',
+    duration: '3 Hours',
+    background_color: '#1e1b4b',
+    text_color: '#ffffff',
+    accent_color: '#a855f7',
+    secondary_color: '#ec4899',
+    surface_color: '#ffffff1a'
+  };
+
+  async function onConfigChange(config) {
+    document.getElementById('header-title').textContent = config.workshop_title || defaultConfig.workshop_title;
+    document.getElementById('header-company').textContent = config.company_name || defaultConfig.company_name;
+    document.getElementById('duration-badge').textContent = `⏱️ ${config.duration || defaultConfig.duration}`;
+    document.getElementById('title-duration').textContent = config.duration || defaultConfig.duration;
+    document.getElementById('title-company').textContent = `🏢 ${config.company_name || defaultConfig.company_name}`;
+  }
+
+  // Initialize everything
+  initProgressDots();
+  updateUI();
+
+  if (window.elementSdk) {
+    window.elementSdk.init({ defaultConfig, onConfigChange });
+  }
+</script>
+</body>
+</html>
